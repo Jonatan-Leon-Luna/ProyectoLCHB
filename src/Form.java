@@ -1,14 +1,11 @@
 import javax.swing.*;
 
-public class Ejercicio1 {
-    private JPanel Identificador;
+public class Form {
     private JTextField contenidoPrincipalTextField;
+    private JPanel panel1;
     private JTextField textField2;
     private JTextField textField3;
-    private JTextField textField4;
+    private JTextField textField1;
     private JButton guardarButton;
     private JButton cancelarButton;
-    private JLabel Nombre;
-    private JLabel PrimerApellido;
-    private JLabel SegundoApellido;
 }
